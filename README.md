@@ -1,3 +1,6 @@
+CREDIT TO PokeDaisy: https://pokedaisy.com, 
+https://gitlab.com/pokedaisy/pokedaisy
+
 # Pokemon-Unbound-3DS
 This is a Pokemon Unbound 3ds dual screen port that add a bottom screen and Much more!
 # Unbound 3DS v1.0.0
